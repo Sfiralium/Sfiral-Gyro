@@ -1,0 +1,36 @@
+Creative Commons Attribution-NonCommercial 4.0 International Public License
+
+By exercising the Licensed Rights (defined below), You accept and agree to be bound by the terms and conditions of this Creative Commons Attribution-NonCommercial 4.0 International Public License ("Public License").
+
+-----------------------------------------------------------------------
+PATENT NOTICE & HARDWARE RIGHTS (ВАЖНОЕ УВЕДОМЛЕНИЕ О ПАТЕНТЕ)
+-----------------------------------------------------------------------
+This repository contains simulation code and schematics related to a hardware device ("Sfiral Gyroscope") which is subject to pending patent applications.
+
+1. PERMITTED USE:
+   You may use the code and schematics for:
+   - Scientific research and verification.
+   - Educational purposes.
+   - Non-commercial digital simulation.
+
+2. RESTRICTED USE (NO MANUFACTURING):
+   This license DOES NOT grant you the right to:
+   - Manufacture, sell, or distribute physical devices based on these schematics.
+   - Use the principles of "Phase Antisymmetry S-Node" for commercial hardware production.
+   
+   Commercial rights for the hardware are reserved by the Patent Holder (O.S. Basargin).
+-----------------------------------------------------------------------
+
+TERMS AND CONDITIONS (CC BY-NC 4.0)
+
+1. License Grant.
+Subject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to:
+a. reproduce and Share the Licensed Material, in whole or in part, for NonCommercial purposes only; and
+b. produce, reproduce, and Share Adapted Material for NonCommercial purposes only.
+
+"NonCommercial" means not primarily intended for or directed towards commercial advantage or monetary compensation.
+
+FULL LEGAL TEXT: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+COPYRIGHT (c) 2026 SFIRALIUM / O.S. BASARGIN.
+ALL RIGHTS RESERVED.
